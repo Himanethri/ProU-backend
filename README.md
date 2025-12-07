@@ -45,39 +45,35 @@ Better-sqlite3 for fast SQL execution
 Environment variable support
 
 🗂 Project Structure
-prou-backend/  
+prou-backend/    
+│    
+├── db/  
+│   ├── dev.sqlite3  
+│   ├── db.js  
+│   ├── migrations/  
+│   │     └── 001_init.sql  
+│   └── sample_data/  
+│         └── seed.sql  
 │  
-
-├── db/
-
-│   ├── dev.sqlite3
-
-│   ├── db.js
-
-│   ├── migrations/
-│   │     └── 001_init.sql
-│   └── sample_data/
-│         └── seed.sql
-│
-├── models/
-│   ├── employeeModel.js
-│   └── taskModel.js
-│
-├── routes/
-│   ├── employees.js
-│   └── tasks.js
-│
-├── middlewares/
-│   └── errorHandler.js
-│
-├── scripts/
-│   ├── run-migrations.js
-│   └── run-seed.js
-│
-├── app.js
-├── index.js
-├── package.json
-├── .env
+├── models/  
+│   ├── employeeModel.js    
+│   └── taskModel.js  
+│    
+├── routes/  
+│   ├── employees.js  
+│   └── tasks.js  
+│  
+├── middlewares/  
+│   └── errorHandler.js  
+│      
+├── scripts/  
+│   ├── run-migrations.js  
+│   └── run-seed.js  
+│    
+├── app.js    
+├── index.js  
+├── package.json  
+├── .env  
 └── README.md
 
 ⚙️ Setup & Installation
@@ -252,10 +248,11 @@ Custom error handler keeps responses consistent
 
 This project demonstrates:
 
-✔ Good understanding of backend structure
-✔ Clean routing and validation
-✔ Real-world relational logic
-✔ Professional code organization
+✔ Good understanding of backend structure  
+✔ Clean routing and validation  
+✔ Real-world relational logic  
+✔ Professional code organization  
 ✔ Ready-to-use SQL database design
 
 I designed the API to be simple, reliable, and scalable while strictly following the assignment requirements.
+
